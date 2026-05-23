@@ -1,16 +1,30 @@
 # Cmqui Boss
 
-## How do I install these formulae?
+## How do I install these packages?
 
-`brew install cmqui/boss/<formula>`
+```sh
+brew tap cmqui/boss
+brew install cmqui/boss/libboss
+brew install cmqui/boss/bossctl
+brew install --cask cmqui/boss/boss-ui
+```
 
-Or `brew tap cmqui/boss` and then `brew install <formula>`.
+Formulae:
 
-Or, in a `brew bundle` `Brewfile`:
+- `libboss`
+- `bossctl`
+
+Casks:
+
+- `boss-ui`
+
+You can also use these in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "cmqui/boss"
-brew "<formula>"
+brew "cmqui/boss/libboss"
+brew "cmqui/boss/bossctl"
+cask "cmqui/boss/boss-ui"
 ```
 
 ## Documentation
